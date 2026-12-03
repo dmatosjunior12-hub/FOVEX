@@ -1,0 +1,23 @@
+# Dados grandes / binários — não subir para o GitHub
+*.seu
+*.jpg
+*.png
+*.zip
+*.bin
+*.log
+
+# Cache Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.mypy_cache/
+
+# Diretórios de trabalho / dados de teste
+_corpus_sintetico/
+_criterio_tmp/
+_extraido/
+_grande/
+_regressao/
+
+# Ambiente
+.sudo_as_admin_successful

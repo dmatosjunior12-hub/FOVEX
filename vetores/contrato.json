@@ -1,0 +1,275 @@
+{
+  "formato": "seuformato/1.0",
+  "gerado_com": "POC Python (leitor de referência)",
+  "aviso": "não regenerar os pacotes válidos — mudou = v2; contrato.json/VETORES.md são reconstruídos deste script",
+  "validos": [
+    {
+      "arquivo": "v1_fidel.seu",
+      "sha256": "14c21aea8b42161aa3d888b89073dc0a431100f53fa0e172d60b3e5ce0e28b17",
+      "modo": "fidel",
+      "membros": [
+        {
+          "path": "dados.csv",
+          "codec": "zstd",
+          "csize": 63,
+          "usize": 54,
+          "sha256": "efade9d5ce1d5653358ce6d5f851a65a400728b98ce3e4e66d3e898ba4f170d2",
+          "sha256_out": "efade9d5ce1d5653358ce6d5f851a65a400728b98ce3e4e66d3e898ba4f170d2"
+        },
+        {
+          "path": "foto.jpg",
+          "codec": "store",
+          "csize": 5554,
+          "usize": 5554,
+          "sha256": "aa0a6c65eae42e23485fd0dee70073934afb745888f1727e7b843b4593d5014b",
+          "sha256_out": "aa0a6c65eae42e23485fd0dee70073934afb745888f1727e7b843b4593d5014b"
+        },
+        {
+          "path": "grande.txt",
+          "codec": "zstd",
+          "csize": 286,
+          "usize": 1189000,
+          "sha256": "5539dc0b202a70ef4970ad9737255d1bbedf2e38d0fc3ba711600f5c1e54394d",
+          "sha256_out": "5539dc0b202a70ef4970ad9737255d1bbedf2e38d0fc3ba711600f5c1e54394d"
+        },
+        {
+          "path": "texto.txt",
+          "codec": "zstd",
+          "csize": 159,
+          "usize": 163,
+          "sha256": "52eb2cec6e1d75e50183a643d0de12c07ef6deec7a72774b93d2283a18fad1d3",
+          "sha256_out": "52eb2cec6e1d75e50183a643d0de12c07ef6deec7a72774b93d2283a18fad1d3"
+        }
+      ]
+    },
+    {
+      "arquivo": "v1_fovea.seu",
+      "sha256": "6e31a1e0348aafab3c01799027c51cae025bdf5bb0efb81dc89fc7798f4e542d",
+      "modo": "fovea",
+      "membros": [
+        {
+          "path": "dados.csv",
+          "codec": "zstd",
+          "csize": 63,
+          "usize": 54,
+          "sha256": "efade9d5ce1d5653358ce6d5f851a65a400728b98ce3e4e66d3e898ba4f170d2",
+          "sha256_out": "efade9d5ce1d5653358ce6d5f851a65a400728b98ce3e4e66d3e898ba4f170d2"
+        },
+        {
+          "path": "foto.jpg",
+          "codec": "avif",
+          "csize": 1311,
+          "usize": 5554,
+          "sha256": "aa0a6c65eae42e23485fd0dee70073934afb745888f1727e7b843b4593d5014b",
+          "sha256_out": "58c27361917a5bb1190d52d84e03583a6b9cf852ca4265433c9adceb6c4d44ce"
+        },
+        {
+          "path": "grande.txt",
+          "codec": "zstd",
+          "csize": 286,
+          "usize": 1189000,
+          "sha256": "5539dc0b202a70ef4970ad9737255d1bbedf2e38d0fc3ba711600f5c1e54394d",
+          "sha256_out": "5539dc0b202a70ef4970ad9737255d1bbedf2e38d0fc3ba711600f5c1e54394d"
+        },
+        {
+          "path": "texto.txt",
+          "codec": "zstd",
+          "csize": 159,
+          "usize": 163,
+          "sha256": "52eb2cec6e1d75e50183a643d0de12c07ef6deec7a72774b93d2283a18fad1d3",
+          "sha256_out": "52eb2cec6e1d75e50183a643d0de12c07ef6deec7a72774b93d2283a18fad1d3"
+        }
+      ]
+    },
+    {
+      "arquivo": "v1_protegido.seu",
+      "sha256": "c448d34c1756ac333a098a2e96e1fdd938cb3b0a40f48fa14b20fa6c9dadac6d",
+      "modo": "fidel",
+      "membros": [
+        {
+          "path": "dados.csv",
+          "codec": "zstd",
+          "csize": 63,
+          "usize": 54,
+          "sha256": "efade9d5ce1d5653358ce6d5f851a65a400728b98ce3e4e66d3e898ba4f170d2",
+          "sha256_out": "efade9d5ce1d5653358ce6d5f851a65a400728b98ce3e4e66d3e898ba4f170d2"
+        },
+        {
+          "path": "foto.jpg",
+          "codec": "store",
+          "csize": 5554,
+          "usize": 5554,
+          "sha256": "aa0a6c65eae42e23485fd0dee70073934afb745888f1727e7b843b4593d5014b",
+          "sha256_out": "aa0a6c65eae42e23485fd0dee70073934afb745888f1727e7b843b4593d5014b"
+        },
+        {
+          "path": "grande.txt",
+          "codec": "zstd",
+          "csize": 286,
+          "usize": 1189000,
+          "sha256": "5539dc0b202a70ef4970ad9737255d1bbedf2e38d0fc3ba711600f5c1e54394d",
+          "sha256_out": "5539dc0b202a70ef4970ad9737255d1bbedf2e38d0fc3ba711600f5c1e54394d"
+        },
+        {
+          "path": "texto.txt",
+          "codec": "zstd",
+          "csize": 159,
+          "usize": 163,
+          "sha256": "52eb2cec6e1d75e50183a643d0de12c07ef6deec7a72774b93d2283a18fad1d3",
+          "sha256_out": "52eb2cec6e1d75e50183a643d0de12c07ef6deec7a72774b93d2283a18fad1d3"
+        }
+      ],
+      "passphrase": "seuformato-v1"
+    },
+    {
+      "arquivo": "v1_regra_bordas.seu",
+      "sha256": "c26e0ef45c53787f45046f1ada5e47abb23f39cb966b37eb9f12a3b9d551f93b",
+      "modo": "fidel",
+      "membros": [
+        {
+          "path": "dados.csv",
+          "codec": "zstd",
+          "csize": 63,
+          "usize": 54,
+          "sha256": "efade9d5ce1d5653358ce6d5f851a65a400728b98ce3e4e66d3e898ba4f170d2",
+          "sha256_out": "efade9d5ce1d5653358ce6d5f851a65a400728b98ce3e4e66d3e898ba4f170d2"
+        },
+        {
+          "path": "foto.jpg",
+          "codec": "store",
+          "csize": 5554,
+          "usize": 5554,
+          "sha256": "aa0a6c65eae42e23485fd0dee70073934afb745888f1727e7b843b4593d5014b",
+          "sha256_out": "aa0a6c65eae42e23485fd0dee70073934afb745888f1727e7b843b4593d5014b"
+        },
+        {
+          "path": "grande.txt",
+          "codec": "zstd",
+          "csize": 286,
+          "usize": 1189000,
+          "sha256": "5539dc0b202a70ef4970ad9737255d1bbedf2e38d0fc3ba711600f5c1e54394d",
+          "sha256_out": "5539dc0b202a70ef4970ad9737255d1bbedf2e38d0fc3ba711600f5c1e54394d"
+        },
+        {
+          "path": "subpasta/nota da ção.txt",
+          "codec": "zstd",
+          "csize": 49,
+          "usize": 40,
+          "sha256": "4b4928f49d06d784a2c68b0c2721a0554ca4cc1f34135a11fe8809cdf39e2643",
+          "sha256_out": "4b4928f49d06d784a2c68b0c2721a0554ca4cc1f34135a11fe8809cdf39e2643"
+        },
+        {
+          "path": "texto.txt",
+          "codec": "zstd",
+          "csize": 169,
+          "usize": 171,
+          "sha256": "681952e906ca0e538b7f5183e0c116a739b7067c511cb951b50a725e7e215d74",
+          "sha256_out": "681952e906ca0e538b7f5183e0c116a739b7067c511cb951b50a725e7e215d74"
+        },
+        {
+          "path": "vazio.txt",
+          "codec": "zstd",
+          "csize": 9,
+          "usize": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "sha256_out": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      ]
+    },
+    {
+      "arquivo": "v1_regra_fcs_menos1.seu",
+      "sha256": "1aebba39cacbf64416171c2571a4050cf14e1c3346663b305610666fd9d0d6d5",
+      "modo": "fidel",
+      "membros": [
+        {
+          "path": "dados.csv",
+          "codec": "zstd",
+          "csize": 63,
+          "usize": 54,
+          "sha256": "efade9d5ce1d5653358ce6d5f851a65a400728b98ce3e4e66d3e898ba4f170d2",
+          "sha256_out": "efade9d5ce1d5653358ce6d5f851a65a400728b98ce3e4e66d3e898ba4f170d2"
+        },
+        {
+          "path": "foto.jpg",
+          "codec": "store",
+          "csize": 5554,
+          "usize": 5554,
+          "sha256": "aa0a6c65eae42e23485fd0dee70073934afb745888f1727e7b843b4593d5014b",
+          "sha256_out": "aa0a6c65eae42e23485fd0dee70073934afb745888f1727e7b843b4593d5014b"
+        },
+        {
+          "path": "grande.txt",
+          "codec": "zstd",
+          "csize": 286,
+          "usize": 1189000,
+          "sha256": "5539dc0b202a70ef4970ad9737255d1bbedf2e38d0fc3ba711600f5c1e54394d",
+          "sha256_out": "5539dc0b202a70ef4970ad9737255d1bbedf2e38d0fc3ba711600f5c1e54394d"
+        },
+        {
+          "path": "texto.txt",
+          "codec": "zstd",
+          "csize": 159,
+          "usize": 163,
+          "sha256": "ddd351f2b6dd2fc3df3d57a6444fa4a9d1d4155c2b659fe6600d614e3b91e79e",
+          "sha256_out": "52eb2cec6e1d75e50183a643d0de12c07ef6deec7a72774b93d2283a18fad1d3"
+        }
+      ]
+    }
+  ],
+  "ataques": [
+    {
+      "arquivo": "v1_ataque_magic.seu",
+      "sha256": "be2d1419081c76ce71a0598c6f885f1b29407e1f4c84afbf6775bd140381f4e0",
+      "operacao": "extract texto.txt (sem passphrase)",
+      "codigo": "ERR_MAGIC"
+    },
+    {
+      "arquivo": "v1_ataque_usize.seu",
+      "sha256": "8043c255e575ecfbc0b46ac117ab1487a52504f0a577e54844db7e3804fe91ea",
+      "operacao": "extract texto.txt (sem passphrase)",
+      "codigo": "ERR_USIZE"
+    },
+    {
+      "arquivo": "v1_ataque_loop.seu",
+      "sha256": "84b6307b0b1d5aaa64c5dcca32b88b169e20a41742bbd1d928bfe3355073c1d2",
+      "operacao": "extract loop.txt (sem passphrase)",
+      "codigo": "ERR_TOTAL"
+    },
+    {
+      "arquivo": "v1_ataque_mac.seu",
+      "sha256": "02e0c98c30a60814866c912e548fc32b0213bf15bf27f5477764d5051fa94d62",
+      "operacao": "extract texto.txt (passphrase=seuformato-v1)",
+      "codigo": "ERR_MAC"
+    },
+    {
+      "arquivo": "v1_ataque_skippable.seu",
+      "sha256": "4b2e6907545c36710ffa580c8cd0f6777e30a515ac669a78073b46e35590fd74",
+      "operacao": "extract dados.csv (sem passphrase)",
+      "codigo": "ERR_FRAME_SKIPPABLE"
+    },
+    {
+      "arquivo": "v1_ataque_lixo.seu",
+      "sha256": "a18eb03daa05f972b0f73d82153882298456ab7b1ccda2f473a29d188153d28f",
+      "operacao": "extract dados.csv (sem passphrase)",
+      "codigo": "ERR_FRAME_TRAILING"
+    },
+    {
+      "arquivo": "v1_ataque_teto.seu",
+      "sha256": "24284fd1335b33acd6262c8e6dd2fd9ffea94ce44054d8936630dc9e7e70e7d7",
+      "operacao": "extract dados.csv (sem passphrase)",
+      "codigo": "ERR_TETO"
+    },
+    {
+      "arquivo": "v1_ataque_version.seu",
+      "sha256": "782f8aa10e29d3172b8235d483564da19eea4f1acd1549998fbc3ff6dfe42ccd",
+      "operacao": "extract texto.txt (sem passphrase)",
+      "codigo": "ERR_VERSION"
+    },
+    {
+      "arquivo": "v1_ataque_soma.seu",
+      "sha256": "d9b59f2a8d86a0c58663631ddaac1876e48f2640baf284fe82787c1b4cd34645",
+      "operacao": "extract dados.csv (sem passphrase)",
+      "codigo": "ERR_SOMA"
+    }
+  ]
+}
