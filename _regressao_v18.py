@@ -34,7 +34,7 @@ def mini_index() -> bytes:
         fd, p = tempfile.mkstemp(suffix=".idx")
         os.close(fd)
         db = sqlite3.connect(p)
-        sqlite_vec.load(db)
+        indexer._load_vec(db)
         db.executescript(indexer.SCHEMA)
         db.commit()
         db.close()
